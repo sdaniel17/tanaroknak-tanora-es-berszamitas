@@ -1,20 +1,16 @@
-﻿using QuestPDF.Infrastructure;
-using System.Globalization;
+﻿Console.WriteLine("===== TANÁRI ELSZÁMOLÓLAP KÉSZÍTŐ =====");
 
-
-
-QuestPDF.Settings.License = LicenseType.Community;
-
-Console.WriteLine("===== TANÁRI ELSZÁMOLÓLAP KÉSZÍTŐ =====");
 
 Console.Write("\nAdd meg az Excel fájl nevét: ");
-string excelFajl = Console.ReadLine()?.Trim().Trim('"') ?? "";
+string excelFajl = Console.ReadLine();
 
 if (!File.Exists(excelFajl))
 {
-    Console.WriteLine("Nem található az Excel fájl!");
+    Console.WriteLine("Nem található az Excel fájl! Indítsd el újra a programot!");
     return;
 }
+
+
 
 decimal oradij;
 
@@ -24,12 +20,7 @@ while (true)
 
     string input = Console.ReadLine() ?? "";
 
-    if (decimal.TryParse(
-        input,
-        NumberStyles.Number,
-        new CultureInfo("hu-HU"),
-        out oradij
-    ) && oradij >= 0)
+    if (decimal.TryParse(input,out oradij) && oradij >= 0)
     {
         break;
     }
