@@ -59,7 +59,3 @@ Minden fájl neve az adott tanár nevéből készül, így az elszámolólapok k
 3. Add meg az óradíjat forintban.
 4. Várd meg, amíg a program feldolgozza az adatokat.
 5. A kész elszámolólapokat keresd az **Elszamololapok** mappában.
-
----
-
-A program segítségével a tanári órák összesítése és az elszámolólapok elkészítése gyorsan, automatikusan és tanáronként külön dokumentumban történik.
